@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Ensures padding/border is included in the element's total width/height */
+}
+.heading{
+    font-size: 60px;
+    text-align: center;
+    text-align-last: center;
+    color: #e5e7eb;
+}
+.main{
+    width: 50%;
+    height: 650px;
+    background-color: #1e293b; 
+    margin: 10% 350px;
+    padding-top: 20px;
+    border:3px;
+    border-style:solid;
+    border-color: black;
+}
+.numbers{
+    width: 100%;
+    height: 200px;
+    background-color: transparent;
+    display: flex;
+    
+}
+.n1{
+    width: 50%;
+    height: 236px;
+    background-color: transparent;
+    border:3px;
+    border-style:solid;
+    border-color: black;
+
+}
+.n01{
+    margin: 70px 90px;
+    padding: 20px;
+    text-align: center;
+    background-color: #020617;
+    color: white;
+}
+.n2{
+    width: 50%;
+    height: 236px;
+    background-color: transparent;
+    border:3px;
+    border-style:solid;
+    border-color: black;
+     
+}
+.n02{
+     margin: 70px 90px;
+    padding: 20px;
+    text-align: center;
+    background-color: #020617;
+     color: white;
+}
+.btns1{
+    width: 100%;
+    height: 100px;
+    background-color: transparent;
+    text-align: center;
+    
+    
+}
+.b1{
+    padding: 10px 50px;
+    margin: 25px;
+    border-radius: 10px;
+    background-color: #38bdf8; 
+}
+.b2{
+    padding: 10px 50px;
+    margin: 25px;
+    border-radius: 10px;
+    background-color: #38bdf8; 
+}
+.result{
+    width: 100%;
+    height: 107px;
+    background-color: #020617;
+    color: #22c55e;   
+    text-align: center;
+    font-size: 25px;
+    border:3px;
+    border-style:solid;
+    border-color: black;
+    padding-top: 10px;
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator</title>
+    <link href="/static/style.css" rel="stylesheet">
+</head>
+<body>
+
+<form method="POST">
+    <div class="main">
+        <div class="heading">CALCULATOR</div>
+        <div class="numbers">
+            <div class="n1">
+            <input class="n01" type="number" name="num1" placeholder="Enter NUMER 1" required>
+            </div>
+            <div class="n2">
+            <input class="n02" type="number" name="num2" placeholder="Enter NUMBER 2" required>
+            </div>
+        </div>
+
+    <br><br>
+    <div class="btns1">
+
+    <button class="b1" type="submit" name="operation" value="add">Add</button>
+    <button class="b1" type="submit" name="operation" value="subtract">Subtract</button>
+    </div>
+    <div class="btns1">
+    <button class="b2" type="submit" name="operation" value="multiply">Multiply</button>
+    <button class="b2" type="submit" name="operation" value="divide">Divide</button>
+    </div>
+     
+    
+      <div class="result">
+        {% if result is not none %}
+        <h2>Result: {{ result }}</h2>
+        {% endif %}
+    </div>
+    </div>
+</form>
+
+</body>
+</html>
